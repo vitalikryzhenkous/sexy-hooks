@@ -161,7 +161,7 @@
 		"@types/node": "^10.12.21",
 		"@types/vscode": "^1.39.0",
 		"eslint": "^5.13.0",
-		"glob": "^7.1.4",
+		"glob": "^14.0.6",
 		"mocha": "^6.1.4",
 		"typescript": "^3.3.1",
 		"vscode-test": "^1.2.0"
